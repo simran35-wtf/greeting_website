@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Greeting App</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7ede2;
+      text-align: center;
+      padding-top: 50px;
+    }
+
+    h1 {
+      color: #2a9d8f;
+    }
+
+    input {
+      padding: 10px;
+      border: 2px solid #2a9d8f;
+      border-radius: 8px;
+      width: 230px;
+      margin-bottom: 15px;
+    }
+
+    button {
+      background-color: #2a9d8f;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 15px;
+      margin: 5px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+
+    button:hover {
+      background-color: #21867a;
+    }
+
+    #message {
+      margin-top: 20px;
+      font-size: 20px;
+      color: #264653;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🌼 Simple Greeting App 🌼</h1>
+
+  <input type="text" id="nameBox" placeholder="Enter your name"><br>
+
+  <button onclick="morning()">Morning</button>
+  <button onclick="afternoon()">Afternoon</button>
+  <button onclick="evening()">Evening</button>
+
+  <p id="message"></p>
+
+  <script>
+    function morning() {
+      let name = document.getElementById("nameBox").value;
+      document.getElementById("message").innerText =
+        "🌞 Good Morning, " + name + "!";
+    }
+
+    function afternoon() {
+      let name = document.getElementById("nameBox").value;
+      document.getElementById("message").innerText =
+        "☀️ Good Afternoon, " + name + "!";
+    }
+
+    function evening() {
+      let name = document.getElementById("nameBox").value;
+      document.getElementById("message").innerText =
+        "🌙 Good Evening, " + name + "!";
+    }
+  </script>
+
+</body>
+</html>
